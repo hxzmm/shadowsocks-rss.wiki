@@ -143,4 +143,4 @@ OSX上可使用GoAgentX的SSR插件。在你本地的 PC 或手机上使用图�
 
 如果你的服务端python版本在2.6以下，那么必须更新python到2.6.x或2.7.x版本
 
-其它参见 [https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/ulimit](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/ulimit)
+其它参见 [https://github.com/hxzmm/shadowsocks-rss/wiki/ulimit](https://github.com/hxzmm/shadowsocks-rss/wiki/ulimit)
