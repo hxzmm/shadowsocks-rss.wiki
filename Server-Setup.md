@@ -25,7 +25,7 @@ apt-get install git
 
 ## 获取源代码 ##
 
-`git clone -b https://github.com/hxzmm/shadowsocksr.git`
+`git clone https://github.com/hxzmm/shadowsocksr.git`
 
 执行完毕后此目录会新建一个shadowsocksr目录，其中根目录的是多用户版（即数据库版，个人用户请忽略这个），子目录中的是单用户版(即shadowsocksr/shadowsocks)。
 
